@@ -5,6 +5,11 @@ Im Folgenden finden Sie die Release Notes für das Jenkins-Dogu.
 Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://docs.cloudogu.com/de/docs/dogus/jenkins/CHANGELOG/).
 
 ## [Unreleased]
+### Changed
+- Jenkins wurde auf v2.580.3 aktualisiert
+
+### Security
+- Sicherheitslücken aus dem [Jenkins Security Advisory 2026-10-28](https://www.jenkins.io/security/advisory/2026-10-28/) geschlossen
 
 ## [v2.580.1-3] - 2026-11-19
 ### Changed
