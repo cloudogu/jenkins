@@ -23,6 +23,10 @@ const createJenkinsApiKey = () => {
     return cy.fixture("testuser_data").then((user) => {
         cy.visit("/jenkins/user/" + user.username + "/security");
 
+        // Jenkins loads the dialog translations asynchronously; opening the token dialog
+        // before they arrive throws "Cannot read properties of undefined (reading 'submit')".
+        cy.window().its("dialog.translations").should("exist");
+
         cy.get("button.api-token-property-add:visible")
             .first()
             .click();
