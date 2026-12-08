@@ -2,9 +2,16 @@
 
 Im Folgenden finden Sie die Release Notes für das Jenkins-Dogu.
 
-Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://docs.cloudogu.com/de/docs/dogus/jenkins/CHANGELOG/).
+Technische Details zu einem Release finden Sie im zugehörigen [Changelog](https://docs.cloudogu.com/de/ecosystem/operations-manual/dogus/jenkins/changelog).
 
 ## [Unreleased]
+
+## [v2.580.3-1] - 2026-12-08
+### Changed
+- Jenkins wurde auf v2.580.3 aktualisiert
+
+### Security
+- Sicherheitslücken aus dem [Jenkins Security Advisory 2026-10-28](https://www.jenkins.io/security/advisory/2026-10-28/) geschlossen
 
 ## [v2.580.1-3] - 2026-11-19
 ### Changed
@@ -252,7 +259,7 @@ Wenn es nicht gesetzt wird, wird das Standard-Image des Kubernetes-Plugins verwe
 
 ## 2.452.4-1
 * Das Dogu bietet nun die Jenkins-Version 2.452.4 an. Die Release Notes von Jenkins finden Sie [hier](https://www.jenkins.io/changelog-stable/2.452.4/).
-* Die Standard JVM im Jenkins ist nun JDK17. JDK11 wird weiterhin unterstützt, mehr Informationen finden Sie [hier](https://docs.cloudogu.com/de/docs/dogus/jenkins/operations/Building_with_custom_Java/).
+* Die Standard JVM im Jenkins ist nun JDK17. JDK11 wird weiterhin unterstützt, mehr Informationen finden Sie [hier](https://docs.cloudogu.com/de/ecosystem/operations-manual/dogus/jenkins/switch_openjdk_versions).
 * Der CVE [CVE-2024-43044](https://nvd.nist.gov/vuln/detail/CVE-2024-43044) wird mit dem Update behoben.
 
 ### Breaking Changes

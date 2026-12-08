@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v2.580.3-1] - 2026-12-08
+### Changed
+- [#304] Update Jenkins to v2.580.3
+
+### Security
+- [#304] Fix [Jenkins Security Advisory 2026-10-28](https://www.jenkins.io/security/advisory/2026-10-28/)
+
 ## [v2.580.1-3] - 2026-11-19
 ### Changed
 - [#300] Update java base image to v21.0.13-3
