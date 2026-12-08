@@ -5,6 +5,8 @@ Below you will find the release notes for the Jenkins Dogu.
 Technical details on a release can be found in the corresponding [Changelog](https://docs.cloudogu.com/en/ecosystem/operations-manual/dogus/jenkins/changelog).
 
 ## [Unreleased]
+
+## [v2.580.3-1] - 2026-12-08
 ### Changed
 - Update Jenkins to v2.580.3
 
